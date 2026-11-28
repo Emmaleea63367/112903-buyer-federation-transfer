@@ -1,0 +1,40 @@
+{
+  "records": [
+    {
+      "id": "review-8",
+      "tenant": "northbay",
+      "seat": "stock",
+      "old": [
+        "legacy",
+        "p18"
+      ],
+      "new": [
+        "modern",
+        "p71"
+      ],
+      "verifiedAt": "2030-04-18T11:02:00Z",
+      "expiresAt": "2030-04-18T11:32:00Z"
+    },
+    {
+      "id": "review-9",
+      "tenant": "northbay",
+      "seat": "quotes",
+      "old": [
+        "legacy",
+        "p18"
+      ],
+      "new": [
+        "modern",
+        "p71"
+      ],
+      "verifiedAt": "2030-04-18T11:04:00Z",
+      "expiresAt": "2030-04-18T11:34:00Z"
+    },
+    {
+      "id": "review-10",
+      "tenant": "northbay",
+      "retracts": "review-9",
+      "effectiveAt": "2030-04-18T11:08:00Z"
+    }
+  ]
+}

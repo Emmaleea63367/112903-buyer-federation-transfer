@@ -1,0 +1,60 @@
+{
+  "records": [
+    {
+      "id": "n-old-quote",
+      "tenant": "northbay",
+      "seat": "quotes",
+      "provider": "legacy",
+      "subject": "p18",
+      "client": "buyer-desk",
+      "actions": [
+        "read-contract-quote"
+      ],
+      "until": "2030-04-18T14:00:00Z"
+    },
+    {
+      "id": "s-old-quote",
+      "tenant": "southbay",
+      "seat": "quotes",
+      "provider": "legacy",
+      "subject": "p18",
+      "client": "buyer-desk",
+      "until": "2030-04-18T18:00:00Z"
+    },
+    {
+      "id": "n-new-quote",
+      "tenant": "northbay",
+      "seat": "quotes",
+      "provider": "modern",
+      "subject": "p71",
+      "client": "buyer-desk",
+      "actions": [
+        "read-your-quote"
+      ],
+      "until": "2030-04-18T17:00:00Z"
+    },
+    {
+      "id": "n-old-stock",
+      "tenant": "northbay",
+      "seat": "stock",
+      "provider": "legacy",
+      "subject": "p18",
+      "client": "buyer-desk",
+      "until": "2030-04-18T16:00:00Z"
+    },
+    {
+      "id": "manager-n",
+      "kind": "manager",
+      "tenant": "northbay",
+      "provider": "modern",
+      "subject": "m51"
+    },
+    {
+      "id": "manager-s",
+      "kind": "manager",
+      "tenant": "southbay",
+      "provider": "legacy",
+      "subject": "m51"
+    }
+  ]
+}
