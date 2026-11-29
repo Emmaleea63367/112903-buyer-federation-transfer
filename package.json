@@ -9,9 +9,11 @@
   "scripts": {
     "start": "node lab/feeds.mjs",
     "test": "node --test",
-    "issuer": "node lab/issuer.mjs"
+    "issuer": "node lab/issuer.mjs",
+    "desk": "node src/app.mjs"
   },
   "dependencies": {
+    "jose": "6.2.18",
     "oidc-provider": "9.15.1"
   }
 }

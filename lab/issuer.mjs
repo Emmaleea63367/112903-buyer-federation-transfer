@@ -90,7 +90,7 @@ export async function openIssuer(label, port) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const old = await openIssuer('legacy', Number(process.env.LEGACY_PORT ?? 4191));
-  const modern = await openIssuer('modern', Number(process.env.MODERN_PORT ?? 4192));
+  const old = await openIssuer('legacy', Number(process.env.LEGACY_PORT || 4191));
+  const modern = await openIssuer('modern', Number(process.env.MODERN_PORT || 4192));
   console.log(`身份方已就绪 http://127.0.0.1:${old.address().port} http://127.0.0.1:${modern.address().port}`);
 }
